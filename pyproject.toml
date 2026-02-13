@@ -1,26 +1,28 @@
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "clawcache-free"
-version = "0.1.0"
-description = "Free LLM cost tracking + exact-match caching"
+version = "0.2.0"
+description = "Free LLM cost tracking + exact‑match caching for OpenClaw – 2026 edition"
 readme = "README.md"
 license = {text = "MIT"}
-requires-python = ">=3.8"
-authors = [{name = "ClawCache Labs", email = "support@clawcache.com"}]
-dependencies = []  # ZERO dependencies
+requires-python = ">=3.9"
+authors = [
+    {name = "ClawCache Team", email = "support@clawcache.com"}
+]
+dependencies = [
+    # no mandatory external dependencies
+]
+urls = {Homepage = "https://www.clawcache.com"}
 
 [project.optional-dependencies]
-dev = ["pytest>=7.0", "black>=23.0"]
+dev = ["pytest>=7.0", "black>=23.0", "mypy>=1.0", "tiktoken>=0.6.0", "anthropic>=0.30.0"]
+tiktoken = ["tiktoken>=0.6.0"]   # for accurate token counting
 
 [project.scripts]
 clawcache = "clawcache.free.cli:main"
-
-[project.urls]
-Homepage = "https://www.clawcache.com"
-Repository = "https://github.com/clawcache/clawcache-free"
 
 [tool.setuptools.packages.find]
 where = ["."]
