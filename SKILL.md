@@ -38,3 +38,8 @@ Use the `--report` flag to show today's spending report.
 
 ### Example prompts
 `clawcache --report`
+
+---
+**🌐 [www.clawcache.com](https://www.clawcache.com)**  
+**📧 [support@clawcache.com](mailto:support@clawcache.com)**
+

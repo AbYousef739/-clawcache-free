@@ -54,3 +54,8 @@ clawcache --version
 The current version is fully functional. A Pro version is planned with upgrades including unlimited executions, higher rate limits, premium model access, cloud sync, priority support, and advanced capabilities.
 
 Star the repo to stay updated on the Pro launch.
+
+---
+**🌐 [www.clawcache.com](https://www.clawcache.com)**  
+**📧 [support@clawcache.com](mailto:support@clawcache.com)**
+

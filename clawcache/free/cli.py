@@ -53,7 +53,7 @@ def show_report() -> None:
         print(f"🎯 Cache Efficiency:   {efficiency:.1f}%")
     print("-" * 50)
     print("Upgrade to Pro for semantic caching:")
-    print("👉 https://clawcache.com/pro")
+    print("👉 https://www.clawcache.com/pro")
 
 def main() -> None:
     """Main CLI entry point"""
@@ -77,7 +77,7 @@ def main() -> None:
     if args.version:
         print("ClawCache Free v0.1.0")
         print("License: MIT")
-        print("https://clawcache.com")
+        print("https://www.clawcache.com")
     elif args.report:
         show_report()
     else:
