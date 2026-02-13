@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clawcache-free"
+version = "0.1.0"
+description = "Free LLM cost tracking + exact-match caching"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [{name = "ClawCache Labs", email = "oss@clawcache.com"}]
+dependencies = []  # ZERO dependencies
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "black>=23.0"]
+
+[project.scripts]
+clawcache = "clawcache.free.cli:main"
+
+[project.urls]
+Homepage = "https://clawcache.com"
+Repository = "https://github.com/clawcache/clawcache-free"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["clawcache*"]
