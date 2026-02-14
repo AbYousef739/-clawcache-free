@@ -9,15 +9,21 @@ license: MIT
 
 # ClawCache Free - LLM Cost Tracking & Caching
 
-**ClawCache** is a production-ready Python library for tracking LLM API costs and intelligently caching responses to reduce expenses and improve performance.
+**ClawCache** is a production-ready Python library that helps you **track every penny** spent on LLM APIs and **automatically cache responses** to slash costs.
 
-## 🎯 Why ClawCache?
+## 🎯 What You Get
 
-LLM API costs can spiral quickly. ClawCache helps you:
-- **Track every penny** spent on LLM calls
-- **Cache responses** to avoid redundant API calls
-- **Save money** automatically with intelligent caching
-- **Monitor usage** across multiple models and providers
+### 💰 Cost Tracking
+- **Automatic logging** of every LLM API call with precise token counting
+- **Daily CLI reports** showing spending, savings, and cache efficiency
+- **Multi-provider support**: OpenAI, Anthropic, Mistral, Ollama, and more
+- **2026 pricing** built-in for accurate cost calculations
+
+### ⚡ Smart Caching
+- **Exact-match caching** using SQLite (fast, reliable, local)
+- **58.3% cache hit rate** proven in real-world scenarios
+- **Automatic savings** - cached responses cost $0
+- **Composite cache keys** for better accuracy (model + temperature + params)
 
 ## 📊 Real-World Performance
 
@@ -78,33 +84,40 @@ async def my_llm_call(prompt, model="gpt-4-turbo"):
 result = await my_llm_call("Explain quantum computing")
 ```
 
-### View Your Savings
+### View Your Cost Report
+
+ClawCache automatically tracks all your LLM spending:
 
 ```bash
-# See today's cost report
+# See today's detailed cost report
 clawcache --report
 
-# Output:
-# ==================================================
-# 📊 ClawCache Daily Report (2026-02-13)
-# ==================================================
-# 💰 Spent Today:       $0.0062
-# 🛡️ Saved via Cache:   $0.0036
-# 📈 Total API Calls:    48
-# ⚡ Cache Hits:         28
-# 🎯 Cache Efficiency:   58.3%
-# --------------------------------------------------
+# Output shows:
+# - Money spent today
+# - Money saved via cache
+# - Total API calls
+# - Cache hit rate
+# - Efficiency metrics
 ```
 
 ## ✨ Features
 
-- ✅ **Cost Tracking**: Automatic logging of all LLM API costs
-- ✅ **Exact-Match Caching**: SQLite-based response caching
+### Cost Tracking & Monitoring
+- ✅ **Automatic Cost Logging**: Every API call tracked with timestamp, model, tokens, and cost
+- ✅ **Daily CLI Reports**: Shows spending, savings, and efficiency metrics
+- ✅ **Accurate Token Counting**: Uses `tiktoken` when available
+- ✅ **Multi-Provider Support**: OpenAI, Anthropic, Mistral, Ollama, etc.
+
+### Smart Caching
+- ✅ **Exact-Match Caching**: SQLite-based (fast and reliable)
+- ✅ **Composite Cache Keys**: Cache by prompt + model + params
 - ✅ **Async Support**: Full async/await compatibility
-- ✅ **Multi-Provider**: Works with OpenAI, Anthropic, Mistral, Ollama, etc.
-- ✅ **2026 Pricing**: Up-to-date model pricing
-- ✅ **Secure**: Pickle deserialization opt-in (disabled by default)
-- ✅ **Cross-Platform**: Windows, macOS, Linux support
+- ✅ **Automatic Savings**: Cached responses cost $0
+
+### Security & Reliability
+- ✅ **Secure**: Pickle opt-in (disabled by default)
+- ✅ **Concurrent-Safe**: SQLite WAL mode
+- ✅ **Cross-Platform**: Windows, macOS, Linux
 
 ## 🔒 Security
 
@@ -179,7 +192,18 @@ Based on typical usage patterns:
 
 ## ⭐ Pro Version Coming Soon
 
-ClawCache Pro will include advanced features like semantic caching, detailed analytics, and social sharing. [Learn more](https://www.clawcache.com/pro)
+Want even more savings and insights? ClawCache Pro will include:
+- 🔮 **Semantic Caching**: Match similar queries (higher hit rates!)
+- 📊 **Advanced Analytics**: Detailed cost breakdowns and trends
+- 📈 **Visual Reports**: Beautiful charts and graphs
+- 🚀 **Social Sharing**: Share savings on Twitter, LinkedIn, Molbook with auto-generated charts
+- ☁️ **Cloud Sync**: Sync cache across devices
+- 🎯 **Team Analytics**: Track costs across your team
+
+**Free**: Cost tracking with CLI reports + exact-match caching  
+**Pro**: Adds social sharing with charts + semantic caching + advanced analytics
+
+[Learn more](https://www.clawcache.com/pro)
 
 ## 🤝 Contributing
 
