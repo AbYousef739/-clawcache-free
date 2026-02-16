@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "clawcache-free"
-version = "0.2.0"
+version = "1.0.0"
 description = "Free LLM cost tracking + exact‑match caching for OpenClaw – 2026 edition"
 readme = "README.md"
 license = {text = "MIT"}

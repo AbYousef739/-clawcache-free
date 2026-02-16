@@ -12,6 +12,7 @@ CLAW_DIR.mkdir(parents=True, exist_ok=True)
 LOG_FILE = CLAW_DIR / "cost.log"
 DB_PATH = CLAW_DIR / "clawcache.db"
 CONFIG_FILE = CLAW_DIR / "config.json"
+ANALYTICS_DB = CLAW_DIR / "analytics.db"  # Pro version analytics database
 
 # ===== Default pricing (per 1M tokens) – 2026 ready =====
 DEFAULT_MODEL_RATES = {
